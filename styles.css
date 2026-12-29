@@ -139,6 +139,8 @@ nav{
   nav{padding:0 18px 0 14px}
 }
 
+@media(max-width:350px){.nav-links{gap:11px}.nav-links a{font-size:13px}}
+
 /* ---------- SHARED MARK ---------- */
 
 /* ---------- SECTION SHELL ---------- */
@@ -249,6 +251,20 @@ h1{font-size:clamp(3.2rem,8.4vw,6.4rem);line-height:.98;letter-spacing:-.03em}
 .worklist li:hover{border-color:var(--accent);color:var(--accent)}
 @media(max-width:860px){.caps{grid-template-columns:1fr}}
 
+/* ---------- PRODUCTS ---------- */
+.shop{padding:clamp(48px,6vw,80px) 0 0}
+.shop+.contact{padding-top:clamp(56px,7vw,88px)}
+.caps.products{padding:0}
+.cap img{width:100%;height:auto;border-radius:12px;border:1px solid var(--hairline);margin-bottom:24px}
+.products .cap{display:flex;flex-direction:column}
+.buy{margin-top:auto;padding-top:26px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.price{font-family:var(--serif);font-weight:600;font-size:1.7rem;letter-spacing:-.02em;line-height:1.2}
+.price small{font-family:var(--sans);font-weight:400;font-size:1rem;letter-spacing:0;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,4vw,56px);align-items:center}
+.feature img{margin-bottom:0}
+.fine{color:var(--muted);font-size:.95rem;max-width:68ch;margin:32px auto 0;text-align:center}
+@media(max-width:860px){.feature{grid-template-columns:1fr}}
+
 /* ---------- MANIFESTO ---------- */
 .manifesto{background:var(--parchment)}
 .manifesto .wrap{max-width:1000px}
@@ -342,7 +358,9 @@ footer{position:relative;padding:48px 0}
 .foot .brand{font-size:16px}
 .foot .meta{font-family:var(--mono);font-size:13px;color:var(--muted)}
 .foot-links{display:flex;gap:22px;font-size:14px;color:var(--ink-soft);height:auto;padding:0;background:none;border:0;border-radius:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.foot-links a{white-space:nowrap}
 .foot-links a:hover{color:var(--accent)}
+@media(max-width:480px){.foot-links{gap:14px;flex-wrap:wrap;justify-content:center}}
 
 /* ---------- CENTERED LAYOUT ---------- */
 .hero,.page-head,.sec-head,.manifesto,.cell,.principle,.cap,footer{text-align:center}
